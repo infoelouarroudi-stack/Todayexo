@@ -1,34 +1,28 @@
-Parfait 😈🔥 on monte clairement d’un cran.
-Voici **1 exercice TRÈS difficile sur Thalès**, **1 exercice TRÈS difficile sur les équations**, et **2 exercices Scratch de dessin**, **tous avec corrections**, **en Markdown**, niveau **3ᵉ +++ (limite lycée)**.
-
----
-
 # 🧠 Exercices avancés – Niveau 3ᵉ (France)
-
----
 
 ## 🔺 Exercice 1 – Théorème de Thalès (niveau très difficile)
 
-On considère un triangle (ABC).
+### Énoncé
 
-* (D) est un point du segment ([AB])
-* (E) est un point du segment ([AC])
-* Les droites ((DE)) et ((BC)) sont parallèles
+On considère un triangle ABC.
 
-Données :
+- D est un point du segment [AB]
+- E est un point du segment [AC]
+- Les droites (DE) et (BC) sont parallèles
 
-* (AB = 10) cm
-* (AC = 15) cm
-* (AD = x) cm
-* (AE = x + 3) cm
-* (BC = 12) cm
+**Données :**
+- AB = 10 cm
+- AC = 15 cm
+- AD = x cm
+- AE = x + 3 cm
+- BC = 12 cm
 
 ### Questions
 
 1. Justifier que le théorème de Thalès est applicable.
 2. Écrire une égalité de Thalès.
-3. Calculer la valeur de (x).
-4. En déduire la longueur (DE).
+3. Calculer la valeur de x.
+4. En déduire la longueur DE.
 
 ---
 
@@ -36,76 +30,50 @@ Données :
 
 #### 1. Justification
 
-* (D \in [AB]), (E \in [AC])
-* ((DE) \parallel (BC))
+- D ∈ [AB], E ∈ [AC]
+- (DE) ∥ (BC)
 
-👉 Le théorème de Thalès est applicable.
-
----
+👉 **Le théorème de Thalès est applicable.**
 
 #### 2. Égalité de Thalès
 
-[
-\frac{AD}{AB} = \frac{AE}{AC}
-]
+$$\frac{AD}{AB} = \frac{AE}{AC}$$
 
-[
-\frac{x}{10} = \frac{x + 3}{15}
-]
+$$\frac{x}{10} = \frac{x + 3}{15}$$
 
----
+#### 3. Résolution de l'équation
 
-#### 3. Résolution de l’équation
+$$15x = 10(x + 3)$$
 
-[
-15x = 10(x + 3)
-]
+$$15x = 10x + 30$$
 
-[
-15x = 10x + 30
-]
+$$15x - 10x = 30$$
 
-[
-15x - 10x = 30
-]
+$$5x = 30$$
 
-[
-5x = 30
-]
+$$x = 6$$
 
-[
-x = 6
-]
+✅ **AD = 6 cm et AE = 9 cm**
 
-✅ **(AD = 6) cm et (AE = 9) cm**
+#### 4. Calcul de DE
 
----
+$$\frac{DE}{BC} = \frac{AD}{AB}$$
 
-#### 4. Calcul de (DE)
+$$\frac{DE}{12} = \frac{6}{10}$$
 
-[
-\frac{DE}{BC} = \frac{AD}{AB}
-]
+$$DE = 12 \times \frac{3}{5} = \frac{36}{5}$$
 
-[
-\frac{DE}{12} = \frac{6}{10}
-]
-
-[
-DE = 12 \times \frac{3}{5} = \frac{36}{5}
-]
-
-✅ **(DE = 7{,}2) cm**
+✅ **DE = 7,2 cm**
 
 ---
 
 ## 🧮 Exercice 2 – Équation du 1er degré (très difficile)
 
-Résoudre l’équation suivante :
+### Énoncé
 
-[
-\frac{3(2x - 1)}{4} - \frac{x + 5}{2} = \frac{5x - 3}{4} + 1
-]
+Résoudre l'équation suivante :
+
+$$\frac{3(2x - 1)}{4} - \frac{x + 5}{2} = \frac{5x - 3}{4} + 1$$
 
 ---
 
@@ -113,53 +81,39 @@ Résoudre l’équation suivante :
 
 #### 1. Élimination des dénominateurs
 
-On multiplie toute l’équation par **4** :
+On multiplie toute l'équation par 4 :
 
-[
-3(2x - 1) - 2(x + 5) = 5x - 3 + 4
-]
-
----
+$$3(2x - 1) - 2(x + 5) = 5x - 3 + 4$$
 
 #### 2. Développement
 
-[
-6x - 3 - 2x - 10 = 5x + 1
-]
+$$6x - 3 - 2x - 10 = 5x + 1$$
 
-[
-4x - 13 = 5x + 1
-]
-
----
+$$4x - 13 = 5x + 1$$
 
 #### 3. Résolution
 
-[
-4x - 5x = 1 + 13
-]
+$$4x - 5x = 1 + 13$$
 
-[
--x = 14
-]
+$$-x = 14$$
 
-[
-x = -14
-]
+$$x = -14$$
 
-✅ **Solution : (x = -14)**
+✅ **Solution : x = -14**
 
 ---
 
-## 🎨 Exercice 3 – Scratch (dessin d’un carré)
+## 🎨 Exercice 3 – Scratch (dessin d'un carré)
 
-On souhaite créer un programme Scratch qui dessine **un carré de côté 100 pas**.
+### Énoncé
+
+On souhaite créer un programme Scratch qui dessine un carré de côté 100 pas.
 
 ### Questions
 
 1. Quels blocs Scratch utiliser ?
 2. Combien de fois doit-on répéter le même motif ?
-3. Pourquoi l’angle est-il de 90° ?
+3. Pourquoi l'angle est-il de 90° ?
 
 ---
 
@@ -167,36 +121,31 @@ On souhaite créer un programme Scratch qui dessine **un carré de côté 100 pa
 
 #### 1. Blocs nécessaires
 
-* **Quand drapeau vert cliqué**
-* **Effacer tout**
-* **Stylo en position d’écriture**
-* **Répéter 4 fois**
-
-  * Avancer de 100 pas
-  * Tourner de 90°
-
----
+- **Quand drapeau vert cliqué**
+- **Effacer tout**
+- **Stylo en position d'écriture**
+- **Répéter 4 fois**
+  - Avancer de 100 pas
+  - Tourner de 90°
 
 #### 2. Nombre de répétitions
 
-Un carré a **4 côtés** → on répète **4 fois**
-
----
+Un carré a 4 côtés → **on répète 4 fois**
 
 #### 3. Angle de rotation
 
-Un carré a **4 angles droits**
-👉 chaque angle mesure **90°**
+Un carré a 4 angles droits 👉 **chaque angle mesure 90°**
 
 ---
 
-## 🌀 Exercice 4 – Scratch (dessin d’une spirale)
+## 🌀 Exercice 4 – Scratch (dessin d'une spirale)
+
+### Énoncé
 
 On souhaite dessiner une spirale :
-
-* Le sprite avance
-* Tourne de 90°
-* La longueur augmente progressivement
+- Le sprite avance
+- Tourne de 90°
+- La longueur augmente progressivement
 
 ### Questions
 
@@ -210,36 +159,39 @@ On souhaite dessiner une spirale :
 
 #### 1. Variable nécessaire
 
-* Variable : `longueur`
-
----
+- **Variable :** `longueur`
 
 #### 2. Principe du programme
 
-* Mettre `longueur` à 10
-* Répéter 20 fois :
-
-  * Avancer de `longueur`
-  * Tourner de 90°
-  * Ajouter 5 à `longueur`
-
----
+- Mettre `longueur` à 10
+- **Répéter 20 fois :**
+  - Avancer de `longueur`
+  - Tourner de 90°
+  - Ajouter 5 à `longueur`
 
 #### 3. Explication
 
 À chaque tour :
+- la direction change
+- la distance augmente
 
-* la direction change
-* la distance augmente
-
-👉 le dessin **s’agrandit progressivement**, ce qui crée une **spirale**
+👉 **Le dessin s'agrandit progressivement, ce qui crée une spirale**
 
 ---
 
-Si tu veux, je peux maintenant :
+## 📝 Notes
 
-* 🔥 te faire un **exercice Thalès + équation mélangés**
-* 🎯 créer un **sujet type Brevet très dur**
-* 🖌️ proposer un **dessin Scratch encore plus stylé** (étoile, rosace, illusion)
+Ces exercices sont de niveau avancé pour la classe de 3ᵉ et préparent aux compétences attendues au lycée.
 
-Dis-moi 😄
+**Compétences travaillées :**
+- Théorème de Thalès avec mise en équation
+- Résolution d'équations complexes avec fractions
+- Algorithmique et programmation visuelle (Scratch)
+- Raisonnement géométrique
+
+---
+
+**Suggestions pour aller plus loin :**
+- 🔥 Exercice combinant Thalès et équations
+- 🎯 Sujet type Brevet très difficile
+- 🖌️ Dessins Scratch avancés (étoile, rosace, illusion)
