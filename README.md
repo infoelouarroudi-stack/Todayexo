@@ -170,8 +170,6 @@ D appartient à [AB], E appartient à [AC], (DE) // (BC), et AD = 4,5 cm.
 2. Calculer AE grâce au théorème de Thalès.
 3. Le triangle ADE est-il rectangle ? Justifier, puis calculer DE en utilisant le théorème de Pythagore (et non le troisième rapport de Thalès).
 4. Vérifier ta valeur de DE en utilisant cette fois le rapport de Thalès BC/DE. Les deux méthodes donnent-elles le même résultat ?
-5. Calculer l'aire du triangle ABC, puis celle du triangle ADE. Quel est le rapport entre les deux aires ? Que remarques-tu par rapport au rapport des longueurs AD/AB ?
-
 ---
 
 ## 🌳 Exercice 4 — Problème concret : l'arbre et le mur
